@@ -1,0 +1,14 @@
+C:\git\Linq\bin\Debug\net10.0\Linq.exe
+C:\git\Linq\bin\Debug\net10.0\Linq.deps.json
+C:\git\Linq\bin\Debug\net10.0\Linq.runtimeconfig.json
+C:\git\Linq\bin\Debug\net10.0\Linq.dll
+C:\git\Linq\bin\Debug\net10.0\Linq.pdb
+C:\git\Linq\obj\Debug\net10.0\Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\git\Linq\obj\Debug\net10.0\Linq.AssemblyInfoInputs.cache
+C:\git\Linq\obj\Debug\net10.0\Linq.AssemblyInfo.cs
+C:\git\Linq\obj\Debug\net10.0\Linq.csproj.CoreCompileInputs.cache
+C:\git\Linq\obj\Debug\net10.0\Linq.dll
+C:\git\Linq\obj\Debug\net10.0\refint\Linq.dll
+C:\git\Linq\obj\Debug\net10.0\Linq.pdb
+C:\git\Linq\obj\Debug\net10.0\Linq.genruntimeconfig.cache
+C:\git\Linq\obj\Debug\net10.0\ref\Linq.dll
